@@ -1,0 +1,101 @@
+{
+ "note": "CMS Medicare Physician & Other Practitioners - by Geography and Service, national level, HCPCS 82306 (25-hydroxy vitamin D test); F=facility, O=office/non-facility summed. Fee-for-service Part B only.",
+ "by_year": {
+  "2013": {
+   "services": 5827937,
+   "beneficiaries_office_setting": 4248945,
+   "medicare_paid_usd": 230148743,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/3c2a4756-0a8c-4e4d-845a-6ad169cb13d3/data"
+   ]
+  },
+  "2014": {
+   "services": 5997461,
+   "beneficiaries_office_setting": 4369962,
+   "medicare_paid_usd": 233721021,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/28181bd2-b377-4003-b73a-4bd92d1db4a9/data"
+   ]
+  },
+  "2015": {
+   "services": 6224235,
+   "beneficiaries_office_setting": 4520571,
+   "medicare_paid_usd": 241878365,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/dbee9609-2c90-43ca-b1b8-161bd9cfcdb2/data"
+   ]
+  },
+  "2016": {
+   "services": 6447499,
+   "beneficiaries_office_setting": 4691308,
+   "medicare_paid_usd": 250616861,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/c7d3f18c-2f00-4553-8cd1-871b727d5cdd/data"
+   ]
+  },
+  "2017": {
+   "services": 6414655,
+   "beneficiaries_office_setting": 4699879,
+   "medicare_paid_usd": 250812899,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/8e96a9f2-ce6e-46fd-b30d-8c695c756bfd/data"
+   ]
+  },
+  "2018": {
+   "services": 6440793,
+   "beneficiaries_office_setting": 4722036,
+   "medicare_paid_usd": 230191698,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/05a85700-052f-4509-af43-7042b9b35868/data"
+   ]
+  },
+  "2019": {
+   "services": 6350542,
+   "beneficiaries_office_setting": 4669560,
+   "medicare_paid_usd": 204232752,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/673030ae-ceed-4561-8fca-b1275395a86a/data"
+   ]
+  },
+  "2020": {
+   "services": 5801733,
+   "beneficiaries_office_setting": 4366335,
+   "medicare_paid_usd": 170396814,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/31eb3018-43e0-4259-a0d8-e7a1112ffd08/data"
+   ]
+  },
+  "2021": {
+   "services": 6460399,
+   "beneficiaries_office_setting": 4764752,
+   "medicare_paid_usd": 190840160,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/f00f462f-bb61-48b1-a321-1c50d78ce175/data"
+   ]
+  },
+  "2022": {
+   "services": 6341005,
+   "beneficiaries_office_setting": 4721007,
+   "medicare_paid_usd": 185030552,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/87304f15-9ed0-41dc-a141-6141a0327453/data"
+   ]
+  },
+  "2023": {
+   "services": 6252582,
+   "beneficiaries_office_setting": 4691269,
+   "medicare_paid_usd": 181012306,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/ddee9e22-7889-4bef-975a-7853e4cd0fbb/data"
+   ]
+  },
+  "2024": {
+   "services": 6420195,
+   "beneficiaries_office_setting": 4794258,
+   "medicare_paid_usd": 185928681,
+   "sources": [
+    "https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data"
+   ]
+  }
+ }
+}
